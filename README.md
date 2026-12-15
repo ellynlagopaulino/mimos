@@ -51,6 +51,7 @@ As fotos ficam em `img/` (WebP, já recortadas e com um ajuste leve de luz e cor
 
 - [x] Fotos e bios da Stephane e da Emily.
 - [x] Bairro: Barrio Martin, ao lado do Parque Urquiza (visitas a domicílio só quando estão perto da zona). O formulário não pede mais e-mail.
+- [x] **E-mail de contato**: mimospetcarerosario@gmail.com (barra do topo, ao lado do formulário e rodapé).
 - [ ] **Para onde vão as consultas do formulário**: configurar `CONFIG.formEndpoint` em `js/main.js` (ex.: Formspree). Sem isso, o formulário funciona em modo demonstração e não envia nada.
 - [ ] **Instagram**: configurar `CONFIG.instagram` em `js/main.js` e trocar o `@mimos.petcare` do rodapé.
 - [ ] **Depoimentos reais** (os atuais são exemplos).
