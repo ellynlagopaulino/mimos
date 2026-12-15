@@ -38,7 +38,7 @@ As fotos ficam em `img/` (WebP, já recortadas e com um ajuste leve de luz e cor
 
 | Lugar | Arquivo |
 |---|---|
-| Hero | `hero-collie-abrazo`, `hero-cachorro-banco`, `hero-perro-pasto` |
+| Hero | `hero-collie-abrazo`, `hero-cachorro-banco`, `hero-collie-perfil` |
 | Nosotras | `nosotras-golden` |
 | Por qué (arco) | `porque-siesta-rosa` |
 | Pocos huéspedes | `casa-abrazo-auto` + selo redondo `badge-cachorro` |
