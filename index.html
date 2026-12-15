@@ -337,15 +337,6 @@
               <a class="btn btn--ghost btn--sm" href="#reservar" data-service="Visitas a domicilio">Consultar</a>
             </article>
           </li>
-          <li>
-            <article class="svc">
-              <div class="svc__icon"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cuidados"/></svg></span></div>
-              <h3>Cuidados especiales</h3><span class="line"></span>
-              <p>Medicación, dietas, cachorros o adultos mayores: con paciencia y atención extra.</p>
-              <p class="svc__meta"><span class="chip">A medida</span></p>
-              <a class="btn btn--ghost btn--sm" href="#reservar" data-service="Cuidados especiales">Consultar</a>
-            </article>
-          </li>
         </ul>
         <button class="carousel__btn carousel__btn--next" type="button" aria-label="Servicio siguiente" data-next><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
         <div class="carousel__dots" data-dots></div>
@@ -480,11 +471,11 @@
         <p class="sub">Siestas, paseos, meriendas y muchas caricias. Así se ve un día cualquiera en casa.</p>
       </header>
       <div class="gallery">
-        <figure class="g1" data-reveal tabindex="0"><div class="ph ph--rosa"><img src="img/galeria-sillon.webp" width="900" height="1200" alt="Siesta abrazadas en el sillón, con manta rosa" loading="lazy" decoding="async" style="object-position:50% 40%"></div><figcaption>Siesta oficial en curso</figcaption></figure>
-        <figure class="g2" data-reveal style="--d:.06s" tabindex="0"><div class="ph ph--manteca"><img src="img/galeria-michi.webp" width="720" height="896" alt="Un gato atigrado y blanco frotándose contra la pared" loading="lazy" decoding="async" style="object-position:55% 40%"></div><figcaption>Los michis también</figcaption></figure>
-        <figure class="g3" data-reveal style="--d:.12s" tabindex="0"><div class="ph ph--salvia"><img src="img/galeria-lapacho.webp" width="900" height="1072" alt="Un perro feliz paseando bajo un lapacho en flor" loading="lazy" decoding="async" style="object-position:35% 45%"></div><figcaption>Paseo bajo los lapachos</figcaption></figure>
-        <figure class="g4" data-reveal style="--d:.18s" tabindex="0"><div class="ph ph--tostado"><img src="img/galeria-otono.webp" width="1280" height="720" alt="Una salchicha entre hojas de otoño en el parque" loading="lazy" decoding="async" style="object-position:40% 50%"></div><figcaption>Otoño en el parque</figcaption></figure>
-        <figure class="g5" data-reveal style="--d:.24s" tabindex="0"><div class="ph ph--rosa"><img src="img/galeria-recreo.webp" width="720" height="1114" alt="Un collie descansando en el pasto con su palito" loading="lazy" decoding="async" style="object-position:50% 30%"></div><figcaption>Recreo en el pasto</figcaption></figure>
+        <figure class="g1" data-reveal><div class="ph ph--rosa"><img src="img/galeria-sillon.webp" width="900" height="1200" alt="Siesta abrazadas en el sillón, con manta rosa" loading="lazy" decoding="async" style="object-position:50% 40%"></div></figure>
+        <figure class="g2" data-reveal style="--d:.06s"><div class="ph ph--manteca"><img src="img/galeria-michi.webp" width="720" height="896" alt="Un gato atigrado y blanco frotándose contra la pared" loading="lazy" decoding="async" style="object-position:55% 40%"></div></figure>
+        <figure class="g3" data-reveal style="--d:.12s"><div class="ph ph--salvia"><img src="img/galeria-lapacho.webp" width="900" height="1072" alt="Un perro feliz paseando bajo un lapacho en flor" loading="lazy" decoding="async" style="object-position:35% 45%"></div></figure>
+        <figure class="g4" data-reveal style="--d:.18s"><div class="ph ph--tostado"><img src="img/galeria-otono.webp" width="1280" height="720" alt="Una salchicha entre hojas de otoño en el parque" loading="lazy" decoding="async" style="object-position:40% 50%"></div></figure>
+        <figure class="g5" data-reveal style="--d:.24s"><div class="ph ph--rosa"><img src="img/galeria-recreo.webp" width="720" height="1114" alt="Un collie descansando en el pasto con su palito" loading="lazy" decoding="async" style="object-position:50% 30%"></div></figure>
       </div>
     </div>
   </section>
@@ -554,95 +545,9 @@
     </div>
   </section>
 
-  <!-- ============ PREGUNTAS ============ -->
-  <section class="section has-wave" id="preguntas">
-    <svg class="wave wave--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="--wave-c:var(--mm-bg)"><use href="#wave"/></svg>
-    <div class="container faq__grid">
-      <div class="faq__intro">
-        <p class="overline" data-reveal>Preguntas frecuentes</p>
-        <h2 data-reveal style="--d:.06s">¿Tenés dudas? <em>Te contamos todo.</em></h2>
-        <p class="body-soft" data-reveal style="--d:.12s">Sabemos que dejar a tu compañero no es fácil. Acá respondemos lo que más nos preguntan.</p>
-        <div class="faq__help" data-reveal style="--d:.18s">
-          <svg class="faq__help-ico" viewBox="0 0 240 190" aria-hidden="true"><use href="#il-ventanita"/></svg>
-          <div><b>¿No encontrás tu respuesta?</b><a class="link-cta" href="#reservar">Escribinos <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-        </div>
-      </div>
-
-      <div class="acc" data-accordion data-reveal style="--d:.1s">
-        <div class="acc__item is-open">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-b">¿Cómo reservo?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-1" role="region" aria-labelledby="faq-1-b"><div><p>Completá el formulario de abajo con las fechas, el servicio y los datos de tu compañero. Te escribimos por WhatsApp para confirmar disponibilidad y coordinar la visita de adaptación.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-b">¿Qué animales cuidan?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-2" role="region" aria-labelledby="faq-2-b" inert><div><p>Perros, gatos, conejos, aves, peces, tortugas y otros compañeros de la casa. Si el tuyo es especial, contanos y lo charlamos.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-b">¿Cuántos huéspedes reciben a la vez?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-3" role="region" aria-labelledby="faq-3-b" inert><div><p>Una sola familia a la vez, a propósito. Si en tu casa son varios, vienen juntos y se quedan juntos; lo que nunca hacemos es mezclar animales de casas distintas. Así tienen su espacio, su ritmo y toda nuestra atención.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-b">¿Voy a recibir novedades?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-4" role="region" aria-labelledby="faq-4-b" inert><div><p>¡Todos los días! Te mandamos fotos, videos y mensajes por WhatsApp para que sepas cómo está, qué comió y dónde durmió la siesta.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-b">¿Qué tengo que llevar?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-5" role="region" aria-labelledby="faq-5-b" inert><div><p>Su comida, su cama o mantita, sus juguetes favoritos y la libreta sanitaria al día. Todo lo que lo haga sentir en casa.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-b">¿Puede tomar medicación o tener una dieta especial?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-6" role="region" aria-labelledby="faq-6-b" inert><div><p>Sí. Contanos todo en el formulario y seguimos las indicaciones de su veterinario al pie de la letra.</p></div></div>
-        </div>
-        <div class="acc__item">
-          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-7-b">¿Dónde están?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
-          <div class="collapse acc__panel" id="faq-7" role="region" aria-labelledby="faq-7-b" inert><div><p>En Barrio Martin, Rosario, al lado del Parque Urquiza. Por la seguridad de los huéspedes, compartimos la dirección exacta al confirmar la reserva. Las visitas a domicilio las hacemos cuando estamos cerca de tu zona.</p></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ZONA ============ -->
-  <section class="section" id="zona" style="padding-top:0">
-    <div class="container">
-      <div class="zona__card" data-reveal>
-        <div>
-          <p class="overline">Dónde estamos</p>
-          <h2>En Barrio Martin, <em>cerquita del río.</em></h2>
-          <p class="body-soft" style="margin-top:18px">Por la seguridad de nuestros huéspedes, la dirección exacta la compartimos cuando se confirma la reserva.</p>
-          <ul class="zona__list">
-            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ubicacion"/></svg><div><b>Barrio Martin, Rosario</b><span>Al lado del Parque Urquiza, cerca del río.</span></div></li>
-            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hospedaje"/></svg><div><b>Visitas a domicilio</b><span>Las hacemos cuando estamos cerca de tu zona. Escribinos y lo coordinamos.</span></div></li>
-            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-confianza"/></svg><div><b>Dirección exacta</b><span>Te la pasamos al confirmar la reserva.</span></div></li>
-          </ul>
-        </div>
-        <div class="map">
-          <!--MAP:start-->
-<svg viewBox="0 0 520 400" role="img" aria-label="Mapa ilustrado de Rosario con la zona aproximada donde estamos: Barrio Martin, junto al Parque Urquiza y el río Paraná">
-<rect width="520" height="400" fill="#F7EFE3"/>
-<g fill="#DCE8D8"><path d="M58 262c18-34 84-40 110-12s10 70-30 74-98-28-80-62Z"/><ellipse cx="318" cy="70" rx="52" ry="30"/><circle cx="120" cy="96" r="24"/></g>
-<g stroke="#EADDC9" stroke-width="3" stroke-linecap="round" transform="rotate(-7 260 200)"><path d="M-40 -60V460"/><path d="M4 -60V460"/><path d="M48 -60V460"/><path d="M92 -60V460"/><path d="M136 -60V460"/><path d="M180 -60V460"/><path d="M224 -60V460"/><path d="M268 -60V460"/><path d="M312 -60V460"/><path d="M356 -60V460"/><path d="M400 -60V460"/><path d="M444 -60V460"/><path d="M488 -60V460"/><path d="M532 -60V460"/><path d="M576 -60V460"/><path d="M-60 -60H600"/><path d="M-60 -16H600"/><path d="M-60 28H600"/><path d="M-60 72H600"/><path d="M-60 116H600"/><path d="M-60 160H600"/><path d="M-60 204H600"/><path d="M-60 248H600"/><path d="M-60 292H600"/><path d="M-60 336H600"/><path d="M-60 380H600"/><path d="M-60 424H600"/><path d="M-60 468H600"/></g>
-<g stroke="#E6D6BE" stroke-width="10" stroke-linecap="round" fill="none" transform="rotate(-7 260 200)"><path d="M-60 136H600"/><path d="M-60 312H600"/><path d="M172 -60V460"/></g>
-<path d="M-20 392 300 128 440 6" stroke="#E6D6BE" stroke-width="10" stroke-linecap="round" fill="none"/>
-<path d="M448 -10C414 62 478 122 448 204s-30 146 12 206H530V-10Z" fill="#BCD5C2"/>
-<path d="M466 26c-14 42 18 84 0 138M452 250c-10 40 4 80 18 120" stroke="#FBF5EC" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".75"/>
-<text x="494" y="300" transform="rotate(-82 494 300)" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="15" fill="#2E5146" opacity=".72">Río Paraná</text>
-<ellipse cx="398" cy="232" rx="40" ry="28" fill="#BCD5C2" stroke="#9DBFA6" stroke-width="2"/>
-<circle class="map__pulse" cx="320" cy="190" r="112" fill="#EC94AA" fill-opacity=".32"/>
-<circle cx="320" cy="190" r="112" fill="#F5C3CE" fill-opacity=".34" stroke="#B4466A" stroke-width="2.2" stroke-dasharray="1 9" stroke-linecap="round"/>
-<circle cx="320" cy="190" r="58" fill="#F5C3CE" fill-opacity=".5"/>
-<circle cx="320" cy="190" r="31" fill="#2E5146"/>
-<svg x="305" y="174" width="30" height="31" style="color:#FBF5EC" overflow="visible"><use href="#simbolo"/></svg>
-<g font-family="Figtree, Arial, sans-serif" font-size="12" font-weight="700" fill="#2E5146" text-anchor="middle"><rect x="350" y="266" width="96" height="22" rx="11" fill="#FBF5EC"/><text x="398" y="281">Parque Urquiza</text></g>
-</svg>
-<!--MAP:end-->
-          <span class="chip chip--rosa map__label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="--acento:var(--mm-frambuesa)"><use href="#i-ubicacion"/></svg>Barrio Martin · zona aproximada</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ RESERVAR (formulario) ============ -->
-  <section class="section reserve pattern" id="reservar">
+  <section class="section reserve pattern has-wave" id="reservar">
+    <svg class="wave wave--top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="--wave-c:var(--mm-bg)"><use href="#wave"/></svg>
     <div class="container">
       <header class="sec-head" data-reveal>
         <svg class="mark" viewBox="0 0 70.51 73.32" aria-hidden="true"><use href="#simbolo"/></svg>
@@ -719,7 +624,6 @@
                   <option>Guardería de día</option>
                   <option>Paseos</option>
                   <option>Visitas a domicilio</option>
-                  <option>Cuidados especiales</option>
                   <option>Todavía no sé, quiero consultar</option>
                 </select>
                 <p class="err" id="e-servicio" aria-live="polite"></p>
@@ -776,6 +680,92 @@
       </div>
     </div>
   </section>
+
+  <!-- ============ PREGUNTAS ============ -->
+  <section class="section" id="preguntas" style="padding-top:0">
+    <div class="container faq__grid">
+      <div class="faq__intro">
+        <p class="overline" data-reveal>Preguntas frecuentes</p>
+        <h2 data-reveal style="--d:.06s">¿Tenés dudas? <em>Te contamos todo.</em></h2>
+        <p class="body-soft" data-reveal style="--d:.12s">Sabemos que dejar a tu compañero no es fácil. Acá respondemos lo que más nos preguntan.</p>
+        <div class="faq__help" data-reveal style="--d:.18s">
+          <svg class="faq__help-ico" viewBox="0 0 240 190" aria-hidden="true"><use href="#il-ventanita"/></svg>
+          <div><b>¿No encontrás tu respuesta?</b><a class="link-cta" href="#reservar">Escribinos <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        </div>
+      </div>
+
+      <div class="acc" data-accordion data-reveal style="--d:.1s">
+        <div class="acc__item is-open">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-b">¿Cómo reservo?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-1" role="region" aria-labelledby="faq-1-b"><div><p>Completá el formulario de reserva con las fechas, el servicio y los datos de tu compañero. Te escribimos por WhatsApp para confirmar disponibilidad y coordinar la visita de adaptación.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-b">¿Qué animales cuidan?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-2" role="region" aria-labelledby="faq-2-b" inert><div><p>Principalmente perros y gatos. Si tenés otro compañero (un conejo, un ave, una tortuga…), contanos y lo charlamos para ver si podemos cuidarlo.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-b">¿Cuántos huéspedes reciben a la vez?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-3" role="region" aria-labelledby="faq-3-b" inert><div><p>Una sola familia a la vez, a propósito. Si en tu casa son varios, vienen juntos y se quedan juntos; lo que nunca hacemos es mezclar animales de casas distintas. Así tienen su espacio, su ritmo y toda nuestra atención.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-b">¿Voy a recibir novedades?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-4" role="region" aria-labelledby="faq-4-b" inert><div><p>¡Todos los días! Te mandamos fotos, videos y mensajes por WhatsApp para que sepas cómo está, qué comió y dónde durmió la siesta.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-b">¿Qué tengo que llevar?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-5" role="region" aria-labelledby="faq-5-b" inert><div><p>Su comida, su cama o mantita, sus juguetes favoritos y la libreta sanitaria al día. Todo lo que lo haga sentir en casa.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-b">¿Puede tomar medicación o tener una dieta especial?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-6" role="region" aria-labelledby="faq-6-b" inert><div><p>Sí. Contanos todo en el formulario y seguimos las indicaciones de su veterinario al pie de la letra.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-7-b">¿Dónde están?<span class="acc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span></button></h3>
+          <div class="collapse acc__panel" id="faq-7" role="region" aria-labelledby="faq-7-b" inert><div><p>En Barrio Martin, Rosario, al lado del Parque Urquiza. Por la seguridad de los huéspedes, compartimos la dirección exacta al confirmar la reserva. Las visitas a domicilio las hacemos cuando estamos cerca de tu zona.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ZONA ============ -->
+  <section class="section" id="zona" style="padding-top:0">
+    <div class="container">
+      <div class="zona__card" data-reveal>
+        <div>
+          <p class="overline">Dónde estamos</p>
+          <h2>En Barrio Martin, <em>cerquita del río.</em></h2>
+          <p class="body-soft" style="margin-top:18px">Por la seguridad de nuestros huéspedes, la dirección exacta la compartimos cuando se confirma la reserva.</p>
+          <ul class="zona__list">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ubicacion"/></svg><div><b>Barrio Martin, Rosario</b><span>Al lado del Parque Urquiza, cerca del río.</span></div></li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hospedaje"/></svg><div><b>Visitas a domicilio</b><span>Las hacemos cuando estamos cerca de tu zona. Escribinos y lo coordinamos.</span></div></li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-confianza"/></svg><div><b>Dirección exacta</b><span>Te la pasamos al confirmar la reserva.</span></div></li>
+          </ul>
+        </div>
+        <div class="map">
+          <!--MAP:start-->
+<svg viewBox="0 0 520 400" role="img" aria-label="Mapa ilustrado de Rosario con la zona aproximada donde estamos: Barrio Martin, junto al Parque Urquiza y el río Paraná">
+<rect width="520" height="400" fill="#F7EFE3"/>
+<g fill="#DCE8D8"><path d="M58 262c18-34 84-40 110-12s10 70-30 74-98-28-80-62Z"/><ellipse cx="318" cy="70" rx="52" ry="30"/><circle cx="120" cy="96" r="24"/></g>
+<g stroke="#EADDC9" stroke-width="3" stroke-linecap="round" transform="rotate(-7 260 200)"><path d="M-40 -60V460"/><path d="M4 -60V460"/><path d="M48 -60V460"/><path d="M92 -60V460"/><path d="M136 -60V460"/><path d="M180 -60V460"/><path d="M224 -60V460"/><path d="M268 -60V460"/><path d="M312 -60V460"/><path d="M356 -60V460"/><path d="M400 -60V460"/><path d="M444 -60V460"/><path d="M488 -60V460"/><path d="M532 -60V460"/><path d="M576 -60V460"/><path d="M-60 -60H600"/><path d="M-60 -16H600"/><path d="M-60 28H600"/><path d="M-60 72H600"/><path d="M-60 116H600"/><path d="M-60 160H600"/><path d="M-60 204H600"/><path d="M-60 248H600"/><path d="M-60 292H600"/><path d="M-60 336H600"/><path d="M-60 380H600"/><path d="M-60 424H600"/><path d="M-60 468H600"/></g>
+<g stroke="#E6D6BE" stroke-width="10" stroke-linecap="round" fill="none" transform="rotate(-7 260 200)"><path d="M-60 136H600"/><path d="M-60 312H600"/><path d="M172 -60V460"/></g>
+<path d="M-20 392 300 128 440 6" stroke="#E6D6BE" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M448 -10C414 62 478 122 448 204s-30 146 12 206H530V-10Z" fill="#BCD5C2"/>
+<path d="M466 26c-14 42 18 84 0 138M452 250c-10 40 4 80 18 120" stroke="#FBF5EC" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".75"/>
+<text x="494" y="300" transform="rotate(-82 494 300)" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="15" fill="#2E5146" opacity=".72">Río Paraná</text>
+<ellipse cx="398" cy="232" rx="40" ry="28" fill="#BCD5C2" stroke="#9DBFA6" stroke-width="2"/>
+<circle class="map__pulse" cx="320" cy="190" r="112" fill="#EC94AA" fill-opacity=".32"/>
+<circle cx="320" cy="190" r="112" fill="#F5C3CE" fill-opacity=".34" stroke="#B4466A" stroke-width="2.2" stroke-dasharray="1 9" stroke-linecap="round"/>
+<circle cx="320" cy="190" r="58" fill="#F5C3CE" fill-opacity=".5"/>
+<circle cx="320" cy="190" r="31" fill="#2E5146"/>
+<svg x="305" y="174" width="30" height="31" style="color:#FBF5EC" overflow="visible"><use href="#simbolo"/></svg>
+<g font-family="Figtree, Arial, sans-serif" font-size="12" font-weight="700" fill="#2E5146" text-anchor="middle"><rect x="350" y="266" width="96" height="22" rx="11" fill="#FBF5EC"/><text x="398" y="281">Parque Urquiza</text></g>
+</svg>
+<!--MAP:end-->
+          <span class="chip chip--rosa map__label"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="--acento:var(--mm-frambuesa)"><use href="#i-ubicacion"/></svg>Barrio Martin · zona aproximada</span>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -806,7 +796,6 @@
           <li><a href="#reservar" data-service="Guardería de día">Guardería de día</a></li>
           <li><a href="#reservar" data-service="Paseos">Paseos</a></li>
           <li><a href="#reservar" data-service="Visitas a domicilio">Visitas a domicilio</a></li>
-          <li><a href="#reservar" data-service="Cuidados especiales">Cuidados especiales</a></li>
         </ul>
       </div>
       <div class="footer__contact">

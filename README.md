@@ -20,16 +20,16 @@ Site estático: HTML + CSS + JS puro, sem build. Para ver, é só abrir o `index
 2. Faixa animada com as frases da casa
 3. Nosotras + carrossel de animais
 4. Por qué Mimos (fundo verde)
-5. Pocos huéspedes, muchos mimos
+5. Una familia a la vez, todos los mimos
 6. Servicios (carrossel; o botão "Consultar" já seleciona o serviço no formulário)
 7. Cómo funciona (3 passos)
 8. Equipo: Stephane e Emily (fundo verde)
-9. Galería "Un día en Mimos"
+9. Galería "Un día en Mimos" (só fotos, com zoom ao passar o mouse)
 10. Testimonios + números (fundo verde)
 11. Banner "¿Te vas de viaje?"
-12. Preguntas frecuentes
-13. Dónde estamos (mapa ilustrado com raio aproximado)
-14. **Formulário de reserva** (conversão)
+12. **Formulário de reserva** (conversão)
+13. Preguntas frecuentes
+14. Dónde estamos (Barrio Martin, mapa ilustrado)
 15. Rodapé
 
 ## Fotos
@@ -54,4 +54,4 @@ As fotos ficam em `img/` (WebP, já recortadas e com um ajuste leve de luz e cor
 - [ ] **Para onde vão as consultas do formulário**: configurar `CONFIG.formEndpoint` em `js/main.js` (ex.: Formspree). Sem isso, o formulário funciona em modo demonstração e não envia nada.
 - [ ] **Instagram**: configurar `CONFIG.instagram` em `js/main.js` e trocar o `@mimos.petcare` do rodapé.
 - [ ] **Depoimentos reais** (os atuais são exemplos).
-- [ ] Confirmar **serviços** (Hospedaje, Guardería de día, Paseos, Visitas a domicilio, Cuidados especiales) e se a visita de adaptação é sem custo.
+- [ ] Confirmar **serviços** (Hospedaje, Guardería de día, Paseos, Visitas a domicilio) e se a visita de adaptação é sem custo.
