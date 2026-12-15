@@ -9,8 +9,8 @@
     // Para onde vão as consultas do formulário (ex.: Formspree → 'https://formspree.io/f/abcd1234').
     // Vazio = modo demonstração: mostra a tela de "gracias" sem enviar nada.
     formEndpoint: '',
-    // Link do Instagram (ex.: 'https://instagram.com/mimos.petcare').
-    instagram: '',
+    // Link do Instagram (perfil: @mimos.petcare.rosario).
+    instagram: 'https://www.instagram.com/mimos.petcare.rosario/',
   };
 
   const $ = (s, c = document) => c.querySelector(s);
