@@ -410,13 +410,15 @@ li:nth-child(even) > .animal .animal__img { --ph-bg: var(--mm-verde-salvia); }
 .member__photo { position: relative; aspect-ratio: 1 / 1.08; }
 .member__photo .ph { position: absolute; inset: 0; border-radius: var(--radius-card); }
 .team__group .member__photo { aspect-ratio: auto; flex: 1; min-height: 360px; }
-.ph.mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 8px; background: none; overflow: visible; }
+/* mosaico "Las dos": posições absolutas (o grid com height:100% quebrava no Safari do iPhone) */
+.ph.mosaic { background: none; overflow: visible; }
 .ph.mosaic::after { display: none; }
-.ph.mosaic > img { position: static; width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 18px; }
-.ph.mosaic { grid-template-columns: 1.25fr 1fr; }
-.ph.mosaic > img:first-child { grid-row: span 2; border-top-left-radius: var(--radius-card); border-bottom-left-radius: var(--radius-card); }
-.ph.mosaic > img:nth-child(2) { border-top-right-radius: var(--radius-card); }
-.ph.mosaic > img:nth-child(3) { border-bottom-right-radius: var(--radius-card); }
+.ph.mosaic > img { position: absolute; inset: auto; object-fit: cover; border-radius: 18px; }
+.ph.mosaic > img:first-child { left: 0; top: 0; bottom: 0; width: calc(55.5% - 4px); height: 100%; border-top-left-radius: var(--radius-card); border-bottom-left-radius: var(--radius-card); }
+.ph.mosaic > img:nth-child(2), .ph.mosaic > img:nth-child(3) { right: 0; width: calc(44.5% - 4px); height: calc(50% - 4px); }
+.ph.mosaic > img:nth-child(2) { top: 0; border-top-right-radius: var(--radius-card); }
+.ph.mosaic > img:nth-child(3) { bottom: 0; border-bottom-right-radius: var(--radius-card); }
+@media (max-width: 639px) { .team__group .member__photo { min-height: 460px; } }
 .member__name {
   position: absolute; left: 7%; right: 7%; bottom: -26px; z-index: 3; text-align: center;
   padding: 14px 16px; border-radius: 18px; background: var(--mm-rosa-mimo); color: var(--mm-verde-monte);
@@ -450,7 +452,6 @@ li:nth-child(even) > .animal .animal__img { --ph-bg: var(--mm-verde-salvia); }
 .gallery { display: grid; gap: var(--gap); grid-template-columns: 1fr 1fr; grid-auto-rows: clamp(150px, 34vw, 220px); }
 .gallery figure { position: relative; margin: 0; border-radius: var(--mm-radius-lg); overflow: hidden; }
 .gallery .g1 { grid-row: span 2; }
-.gallery .g5 { grid-column: 1 / -1; }
 .gallery .ph { position: absolute; inset: 0; transition: transform .8s var(--mm-ease); }
 .gallery figure:hover .ph { transform: scale(1.04); }
 .gallery figcaption {
@@ -500,6 +501,7 @@ li:nth-child(even) > .animal .animal__img { --ph-bg: var(--mm-verde-salvia); }
 .banner { position: relative; z-index: 0; color: var(--mm-crema); text-align: center; padding: clamp(150px, 16vw, 230px) 0; overflow: hidden; }
 .banner__bg { position: absolute; inset: 0; z-index: -1; }
 .banner__bg .ph { position: absolute; inset: 0; }
+.banner__bg .ph > img { object-position: 50% 50%; }
 .banner__bg::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgba(34,48,42,.62), rgba(46,81,70,.8)); }
 .banner__bg .ph__art { opacity: .28; padding: clamp(80px, 14%, 200px) 25%; }
 .banner__bg .ph__tag { z-index: 3; top: auto; bottom: calc(var(--wave-h) + 16px); left: 20px; }
@@ -507,6 +509,14 @@ li:nth-child(even) > .animal .animal__img { --ph-bg: var(--mm-verde-salvia); }
 .banner h2 em { color: var(--mm-rosa-mimo); }
 .banner .sub { margin: 20px auto 0; max-width: 52ch; color: var(--on-dark-soft); font-size: clamp(1.05rem, 1.5vw, 1.2rem); }
 .banner .mark { color: var(--mm-crema); }
+/* no celular a foto vira uma faixa no topo (o cachorro aparece inteiro) e o texto fica embaixo, no verde */
+@media (max-width: 700px) {
+  .banner { background: var(--mm-verde-monte); padding: 0 0 150px; }
+  .banner__bg { position: relative; inset: auto; z-index: 0; height: clamp(260px, 78vw, 360px); margin-bottom: -28px; }
+  .banner__bg .ph > img { object-position: 50% 62%; }
+  .banner__bg::after { background: linear-gradient(180deg, rgba(46,81,70,.25) 0%, rgba(46,81,70,0) 22%, rgba(46,81,70,0) 62%, var(--mm-verde-monte) 100%); }
+  .banner .container { position: relative; z-index: 1; }
+}
 
 /* ---------- FAQ ---------- */
 .faq__grid { display: grid; gap: 48px; }
