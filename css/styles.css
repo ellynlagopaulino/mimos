@@ -592,6 +592,8 @@ input[type="date"].input { min-height: 52px; }
 .pick input:checked + span .ico { --acento: var(--mm-rosa-mimo); }
 .pick input:focus-visible + span { outline: 3px solid var(--mm-focus); outline-offset: 2px; }
 .pick[aria-invalid="true"] span { border-color: var(--mm-frambuesa); }
+.pick--size span { min-width: 58px; padding: 10px 14px; justify-content: center; font-weight: 700; letter-spacing: .04em; }
+.field__hint { margin-top: 8px; font-size: .8125rem; color: var(--mm-text-soft); }
 .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 .form__submit { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 30px; }
 .form__submit .btn { min-width: 220px; }

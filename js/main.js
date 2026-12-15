@@ -192,9 +192,13 @@
     servicio: $('#f-servicio'),
     desde: $('#f-desde'),
     hasta: $('#f-hasta'),
+    raza: $('#f-raza'),
+    mensaje: $('#f-mensaje'),
   };
-  const animalesWrap = $('#f-animales');
-  const animales = () => $$('input[name="animales"]:checked', form).map((i) => i.value);
+  // grupos de opções (checkbox): o erro fica no contêiner do grupo
+  const groups = { animales: $('#f-animales'), tamano: $('#f-tamano') };
+  const checked = (name) => $$(`input[name="${name}"]:checked`, form).map((i) => i.value);
+  const animales = () => checked('animales');
   let submitted = false;
 
   // datas: não permitir datas passadas
@@ -211,13 +215,16 @@
     },
     companero: () => (f.companero.value.trim() ? '' : '¿Cómo se llama? Así lo llamamos por su nombre.'),
     animales: () => (animales().length ? '' : 'Elegí al menos una opción.'),
+    tamano: () => (checked('tamano').length ? '' : 'Elegí el tamaño.'),
+    raza: () => (f.raza.value.trim() ? '' : 'Contanos la raza (si no tiene, poné “mestizo”).'),
     servicio: () => (f.servicio.value ? '' : 'Elegí un servicio (o “Todavía no sé”).'),
     hasta: () => (f.desde.value && f.hasta.value && f.hasta.value < f.desde.value ? 'La fecha de salida tiene que ser después de la llegada.' : ''),
+    mensaje: () => (f.mensaje.value.trim().length >= 10 ? '' : 'Contanos un poco de tu compañero: edad, rutina, mañas, lo que necesite.'),
   };
 
   function validate(key) {
     const msg = rules[key]();
-    const target = key === 'animales' ? animalesWrap : f[key];
+    const target = groups[key] || f[key];
     const err = $(`#e-${key}`);
     if (err) err.textContent = msg;
     target.setAttribute('aria-invalid', msg ? 'true' : 'false');
@@ -226,8 +233,8 @@
 
   // valida ao sair do campo (se já tiver algo) e corrige em tempo real depois do 1º envio
   Object.keys(rules).forEach((key) => {
-    if (key === 'animales') {
-      animalesWrap.addEventListener('change', () => { if (submitted) validate('animales'); });
+    if (groups[key]) {
+      groups[key].addEventListener('change', () => { if (submitted) validate(key); });
       return;
     }
     const el = f[key];
@@ -264,10 +271,10 @@
     submitted = true;
     errorBox.hidden = true;
 
-    const order = ['nombre', 'whatsapp', 'companero', 'animales', 'servicio', 'hasta'];
+    const order = ['nombre', 'whatsapp', 'companero', 'animales', 'tamano', 'raza', 'servicio', 'hasta', 'mensaje'];
     const invalid = order.filter((k) => !validate(k));
     if (invalid.length) {
-      const first = invalid[0] === 'animales' ? $('input[name="animales"]', form) : f[invalid[0]];
+      const first = groups[invalid[0]] ? $(`input[name="${invalid[0]}"]`, form) : f[invalid[0]];
       first.focus();
       return;
     }
@@ -276,6 +283,8 @@
     const honeypot = data.get('_gotcha');
     data.delete('animales');
     data.set('animales', animales().join(', '));
+    data.delete('tamano');
+    data.set('tamano', checked('tamano').join(', '));
     data.set('_subject', `Nueva consulta Mimos — ${f.companero.value.trim()} (${f.servicio.value})`);
 
     card.classList.add('is-sending');
