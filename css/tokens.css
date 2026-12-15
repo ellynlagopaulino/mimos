@@ -1,0 +1,89 @@
+:root {
+  /* Mimos — Pet Care & Stay · design tokens v1.0 */
+
+  /* Paleta */
+  --mm-verde-monte: #2E5146;
+  --mm-rosa-mimo: #F5C3CE;
+  --mm-crema: #FBF5EC;
+  --mm-verde-salvia: #BCD5C2;
+  --mm-rosa-porotito: #EC94AA;
+  --mm-verde-hoja: #6E9A7E;
+  --mm-dulce-de-leche: #C98A55;
+  --mm-manteca: #F7E0A6;
+  --mm-frambuesa: #B4466A;
+  --mm-lino: #F2E8DA;
+  --mm-arena: #DCCAB2;
+  --mm-tinta: #22302A;
+
+  /* Semánticos */
+  --mm-bg: var(--mm-crema);
+  --mm-bg-alt: var(--mm-lino);
+  --mm-surface: #FFFFFF;
+  --mm-surface-rosa: var(--mm-rosa-mimo);
+  --mm-surface-salvia: var(--mm-verde-salvia);
+  --mm-text: var(--mm-tinta);
+  --mm-text-soft: rgba(34,48,42,.72);
+  --mm-heading: var(--mm-verde-monte);
+  --mm-brand: var(--mm-verde-monte);
+  --mm-accent: var(--mm-rosa-porotito);
+  --mm-link: var(--mm-frambuesa);
+  --mm-border: var(--mm-arena);
+  --mm-focus: var(--mm-frambuesa);
+  --mm-success: var(--mm-verde-hoja);
+  --mm-warning: var(--mm-dulce-de-leche);
+
+  /* Tipografía */
+  --mm-font-display: 'Fraunces', 'Georgia', serif;
+  --mm-font-body: 'Figtree', 'Helvetica Neue', Arial, sans-serif;
+  --mm-text-xs: 0.8125rem;
+  --mm-text-sm: 0.9375rem;
+  --mm-text-base: 1.0625rem;
+  --mm-text-lg: 1.25rem;
+  --mm-text-xl: 1.5rem;
+  --mm-text-2xl: 2rem;
+  --mm-text-3xl: 2.75rem;
+  --mm-text-4xl: 3.75rem;
+  --mm-text-5xl: 5rem;
+  --mm-leading-tight: 1.08;
+  --mm-leading-snug: 1.25;
+  --mm-leading-normal: 1.55;
+  --mm-leading-relaxed: 1.7;
+
+  /* Espaciado (base 4) */
+  --mm-space-1: 4px;
+  --mm-space-2: 8px;
+  --mm-space-3: 12px;
+  --mm-space-4: 16px;
+  --mm-space-5: 24px;
+  --mm-space-6: 32px;
+  --mm-space-7: 48px;
+  --mm-space-8: 64px;
+  --mm-space-9: 96px;
+  --mm-space-10: 128px;
+
+  /* Bordes y radios */
+  --mm-radius-xs: 6px;
+  --mm-radius-sm: 10px;
+  --mm-radius-md: 16px;
+  --mm-radius-lg: 24px;
+  --mm-radius-xl: 36px;
+  --mm-radius-pill: 999px;
+  --mm-radius-almohadon: 42% 58% 55% 45% / 48% 42% 58% 52%;
+  --mm-border: 1.5px solid var(--mm-arena);
+
+  /* Sombras cálidas (nunca negras) */
+  --mm-shadow-sm: 0 1px 2px rgba(46,81,70,.08), 0 2px 6px rgba(46,81,70,.06);
+  --mm-shadow-md: 0 6px 18px -6px rgba(46,81,70,.18), 0 2px 6px rgba(46,81,70,.06);
+  --mm-shadow-lg: 0 24px 48px -16px rgba(46,81,70,.25);
+
+  /* Movimiento */
+  --mm-ease: cubic-bezier(.3,.7,.4,1);
+  --mm-dur: 220ms;
+
+  --mm-container: 1180px;
+}
+
+/* Fraunces con su eje SOFT al máximo: la versión 'almohadón' de la serif */
+.mm-display, h1, h2, h3 { font-family: var(--mm-font-display); font-variation-settings: 'SOFT' 100, 'WONK' 0; }
+
+@media (prefers-reduced-motion: reduce) { :root { --mm-dur: 0ms; } }
